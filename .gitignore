@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+expenses.local.json
+*.bak
