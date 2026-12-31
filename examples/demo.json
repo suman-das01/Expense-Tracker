@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Bus",
+    "amount": 20,
+    "category": "Travel",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Lunch",
+    "amount": 70,
+    "category": "Food",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Tea",
+    "amount": 10,
+    "category": "Food",
+    "date": "2027-01-02"
+  }
+]
